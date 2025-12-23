@@ -1,0 +1,2 @@
+AUDIO_DENGAN_NOISE_TINGGI.ipynb filter=lfs diff=lfs merge=lfs -text
+AUDIO_DENGAN_NOISE_RENDAH.ipynb filter=lfs diff=lfs merge=lfs -text
